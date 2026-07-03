@@ -1,0 +1,41 @@
+id,date,customer_name,product,rating,feedback,category
+1,2024-01-05,Amit Sharma,Mobile App,5,"The app is absolutely fantastic! Super smooth and intuitive. Best purchase ever.",App
+2,2024-01-07,Priya Mehta,Website,2,"Website keeps crashing. Very frustrating experience. Needs serious fixing.",Website
+3,2024-01-10,Rahul Verma,Mobile App,4,"Good app overall. Some minor bugs but nothing too bad. Would recommend.",App
+4,2024-01-12,Sneha Patel,Customer Support,1,"Horrible support! Waited 3 hours and got no resolution. Completely useless.",Support
+5,2024-01-15,Vikram Singh,Product Quality,5,"Excellent quality product! Exceeded my expectations. Will buy again.",Product
+6,2024-01-18,Ananya Roy,Website,3,"Average website. Okay design but could be faster and more responsive.",Website
+7,2024-01-20,Karan Joshi,Mobile App,5,"Absolutely love this app. Works perfectly. No complaints at all!",App
+8,2024-01-22,Divya Nair,Customer Support,4,"Support team was helpful and resolved my issue quickly. Good experience.",Support
+9,2024-01-25,Suresh Kumar,Product Quality,2,"Product broke after two days. Very poor quality. Disappointed.",Product
+10,2024-02-01,Meera Iyer,Website,5,"Beautiful website! Very easy to navigate and find what I need.",Website
+11,2024-02-03,Arjun Das,Mobile App,3,"App is decent but needs improvement in performance. Sometimes lags.",App
+12,2024-02-06,Pooja Gupta,Customer Support,5,"Outstanding support! The agent solved my problem in minutes. Very happy!",Support
+13,2024-02-09,Rohan Kapoor,Product Quality,4,"Good product. Durable and well-made. Only minor issue with packaging.",Product
+14,2024-02-12,Kavita Rao,Website,1,"Terrible experience. Page not loading. Waste of time. Very bad design.",Website
+15,2024-02-15,Nikhil Bose,Mobile App,5,"Perfect app. Smooth, fast, and feature-rich. Highly recommended!",App
+16,2024-02-18,Swati Chandra,Customer Support,2,"Support was unhelpful and rude. No solution provided. Very bad.",Support
+17,2024-02-20,Deepak Menon,Product Quality,5,"Amazing product! Great value for money. Very satisfied with my purchase.",Product
+18,2024-02-22,Ritu Agarwal,Website,4,"Nice website. Clean layout and good speed. Minor improvements needed.",Website
+19,2024-02-25,Ashok Tiwari,Mobile App,2,"App crashes frequently. Very buggy and unreliable. Fix the issues please.",App
+20,2024-03-01,Sunita Pillai,Customer Support,3,"Support was okay. Took time but eventually resolved the issue.",Support
+21,2024-03-04,Manish Shah,Product Quality,1,"Worst product I have ever bought. Completely useless. Total waste of money.",Product
+22,2024-03-07,Neha Bansal,Website,5,"Excellent website! Fast, responsive, and beautiful design. Love it!",Website
+23,2024-03-10,Vijay Reddy,Mobile App,4,"Great app with lots of useful features. Minor UI issues but good overall.",App
+24,2024-03-13,Poonam Jain,Customer Support,5,"Wonderful support experience! Very professional and caring team.",Support
+25,2024-03-16,Alok Mishra,Product Quality,3,"Product is average. Nothing special but nothing terrible either.",Product
+26,2024-03-19,Shweta Singh,Website,4,"Good website but needs mobile optimization. Desktop works great.",Website
+27,2024-03-22,Rajesh Kumar,Mobile App,1,"Absolutely terrible app. Nothing works. Constant crashes. Uninstalled.",App
+28,2024-03-25,Ankita Sharma,Customer Support,4,"Good support team. Friendly and knowledgeable. Issue solved quickly.",Support
+29,2024-03-28,Sanjay Mehta,Product Quality,5,"Outstanding quality! Exactly as described. Very happy with this product.",Product
+30,2024-04-01,Geeta Verma,Website,2,"Poor website experience. Confusing navigation and slow loading times.",Website
+31,2024-04-04,Tarun Joshi,Mobile App,5,"Best app on the market! Incredibly smooth and well-designed.",App
+32,2024-04-07,Rekha Pillai,Customer Support,1,"Worst customer service ever. Rude staff and no resolution. Disgusting.",Support
+33,2024-04-10,Mohan Das,Product Quality,4,"Quality product. Good build and works as expected. Satisfied customer.",Product
+34,2024-04-13,Shreya Gupta,Website,5,"Wonderful website! Great UX and very intuitive to use. Highly recommended.",Website
+35,2024-04-16,Anil Kapoor,Mobile App,3,"App is fine. Some features are good but UI needs improvement.",App
+36,2024-04-19,Lakshmi Rao,Customer Support,5,"Exceptional support! Fast, friendly and very effective. Loved the experience.",Support
+37,2024-04-22,Girish Bose,Product Quality,2,"Product quality is disappointing. Not worth the price at all.",Product
+38,2024-04-25,Mamta Tiwari,Website,3,"Website is okay. Average speed and design. Nothing stands out.",Website
+39,2024-04-28,Sunil Chandra,Mobile App,4,"Very good app. Clean interface and mostly smooth experience.",App
+40,2024-05-01,Parvati Menon,Customer Support,5,"Amazing support team! Very quick to respond and very helpful. Thank you!",Support
